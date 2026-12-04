@@ -126,11 +126,10 @@ Contact
 
 Akshaya M. R
 
-B.Tech Electronics and Communication Engineering Student
+B.Tech Electronics and Communication Engineering Graduate
 
 GitHub: "https://github.com/YOUR-GITHUB-USERNAME"
 
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
-Hema Kalyan - kalyanmurapaka274@gmail.com
