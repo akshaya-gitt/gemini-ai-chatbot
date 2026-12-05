@@ -42,7 +42,7 @@ Installation
 
 1. Clone the repository
 
-git clone https://github.com/YOUR-GITHUB-USERNAME/gemini-ai-chatbot.git
+git clone https://github.com/akshaya-gitt/gemini-ai-chatbot.git
 cd gemini-ai-chatbot
 
 2. Install the required dependencies
