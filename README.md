@@ -128,7 +128,7 @@ Akshaya M. R
 
 B.Tech Electronics and Communication Engineering Graduate
 
-GitHub: "https://github.com/YOUR-GITHUB-USERNAME"
+GitHub: https://github.com/akshaya-gitt
 
 ---
 
